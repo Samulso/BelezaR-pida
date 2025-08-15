@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/src/public/styles/cadastre-se/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Cadastro</title>
+</head>
+<body>
+
+        <a href="login.html" class="back-button"><i class="fa-solid fa-circle-arrow-left"></i></a>
+        
+    <div class="shape"></div>
+    <h1 class="appName">Beleza Rápida</h1>
+    
+
+    <div class="container">
+        <div class="forms-container">
+            <div class="signin-signup">
+                <form action="/cadastro" method="POST">
+                    <h2 class="title">Seja Bem-Vindo(a)!</h2>
+                    <p class="sub-title">Vamos realizar seu cadastro</p>
+
+                    <div class="input-field">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" name="email" placeholder="email">
+                    </div>
+
+                    <div class="input-field">
+                        <i class="fas fa-user"></i>
+                        <input type="text" name="nome" placeholder="nome">
+                    </div>
+
+                    <div class="input-field">
+                        <i class="fas fa-phone"></i>
+                        <input type="tel" id="telefone" name="telefone" placeholder="telefone">
+
+                        <script>
+                            function formatarTelefone(valor) {
+                                    valor = valor.replace(/\D/g, ""); // Remove tudo que não é dígito
+                                    valor = valor.replace(/^(\d{2})(\d)/g, "($1) $2"); // Coloca parênteses nos dois primeiros dígitos
+                                    valor = valor.substring(0, 14);
+                                    valor = valor.replace(/(\d{5})(\d)/, "$1-$2"); // Coloca hífen após os 5 dígitos seguintes
+                                return valor;
+                            }
+
+                                const input = document.getElementById('telefone');
+                                    input.addEventListener('input', function(e) {
+                                        e.target.value = formatarTelefone(e.target.value);
+                                });
+
+                                
+                        </script>
+                    </div>
+
+                    <div class="input-field">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" name="senha" placeholder="senha">
+                    </div>
+
+                    <div class="input-field">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" name="senha2" placeholder="confirmar senha">
+                    </div>
+
+                    <button type="submit" value="register" class="button-01">Registrar</button>
+                </form>
+
+                   
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
+
+
