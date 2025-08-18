@@ -1,9 +1,14 @@
 @import url(global.css);
 @import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&family=League+Spartan:wght@100..900&display=swap');
 
+
+body{
+    padding: 1rem;
+    margin
+}
 .title {
     text-align: center;
-    font-size: 3.9rem;
+    font-size: 3rem;
     color: #ebfcff;
     margin-bottom: 50px;
     position: fixed;
@@ -45,6 +50,9 @@ span {
     gap: 12px;
     list-style: none;
 }
+.panel-button a:hover{
+    background-color: #1d393d; 
+}
 
 .panel-button {
     display: flex;
@@ -59,6 +67,8 @@ span {
     font-size: 40px;
     transition: background-color 0.3s ease;
     text-decoration: none;
+    padding-left: 1rem;
+    padding-right: 1rem;
 }
 
 .panel-button:hover {
