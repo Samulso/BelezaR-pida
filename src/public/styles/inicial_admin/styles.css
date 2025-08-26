@@ -1,0 +1,77 @@
+@import url(global.css);
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&family=League+Spartan:wght@100..900&display=swap');
+
+
+body{
+    padding: 1rem;
+    margin
+}
+.title {
+    text-align: center;
+    font-size: 3rem;
+    color: #ebfcff;
+    margin-bottom: 50px;
+    position: fixed;
+    top: 30px;
+}
+
+#header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #2b565d; 
+    padding: 100px 0;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+span {
+    font-size: 35px;
+    color: #ebfcff;
+    position: absolute;
+    bottom: 60px;
+}
+
+#container {
+    position: absolute;
+    display: flex;
+    padding-top: 250px;
+    padding-bottom: 100px;
+}
+
+.panel-buttons {
+    top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    list-style: none;
+}
+.panel-button a:hover{
+    background-color: #1d393d; 
+}
+
+.panel-button {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    border: none;
+    justify-content: center;
+    background-color: #2b565d;
+    color: white;
+    border-radius: 100px;
+    padding: 9px 40px;
+    font-size: 40px;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.panel-button:hover {
+    background-color: #1d393d; 
+}
+

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beleza Rápida</title>
+    <link rel="stylesheet" href="src/public/styles/inicial/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://unpkg.com/scrollreveal"></script>
+</head>
+
+<body>
+
+    <div id="header">
+        <h1 class="title">Beleza rápida</h1>
+        <div class="input-group">
+            <div class="input-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <input id="search" type="text" class="input-field" placeholder="pesquisar por cortes">
+        </div>
+    </div>
+
+    <div id="container">
+
+        <ul class="items">
+            <!-- Os serviços serão carregados dinamicamente aqui -->
+            
+            <li id="no_results">
+                Nenhum resultado encontrado
+            </li>
+            
+        </ul>
+    </div> 
+
+    <div id="AgendarModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close-btn">&times;</span>
+
+            <div class="servico-info">
+                <h1>Agendar</h1>
+
+                <div class="modal-item-image">
+                    <img src="src/images/corte_simples.jpg" alt="">
+                </div>
+                <div class="item-content">
+                    <h2 class="modal-item-title">
+                        Corte simples
+                    </h2>
+
+                    <span class="modal-item-price">
+                        R$50,00
+                    </span>
+                </div>
+
+                <div class="form-agendamento">
+                    <div class="floating-label">
+                        <input type="date" id="data-atendimento" required placeholder=" " />
+                        <label for="data-atendimento">Data do Atendimento</label>
+                    </div>
+                  
+                    <div id="profissionais-container" style="display:none;">
+                        <div class="floating-label">
+                            <select id="profissional" required>
+                            <option value="" disabled selected hidden></option>
+                            <!-- Os profissionais serão carregados dinamicamente aqui -->
+                            </select>
+                            <label for="profissional">Escolha um Profissional</label>
+                        </div>
+                    </div>
+                  
+                    <div id="horarios-container" style="display: none;">
+                        <label for="horario">Horários Disponíveis:</label>
+                        <div class="horarios">
+
+                        </div>
+                    </div>
+                        <button type="submit">Confirmar Agendamento</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <nav>
+        <ul>
+            <li>
+                <a href="#home">
+                    <span class="icon">
+                        <i class="fa-solid fa-house"></i>
+                    </span>
+                    <span class="text">Início</span>
+                </a>
+            </li>
+            <li>
+                <a href="historico.html">
+                    <span class="icon">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                    </span>
+                    <span class="text">Histórico</span>
+                </a>
+            </li>
+            <li>
+                <a href="servicos.html">
+                    <span class="icon">
+                        <i class="fa-solid fa-scissors"></i>
+                    </span>
+                    <span class="text">Serviços</span>
+                </a>
+            </li>
+            <li>
+                <a href="profissionais.html">
+                    <span class="icon">
+                        <i class="fa-solid fa-users"></i>
+                    </span>
+                    <span class="text">Profissionais</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <script src="src/javascript/inicial.js"></script>
+</body>
+
+</html>
+
